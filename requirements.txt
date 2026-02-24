@@ -1,0 +1,10 @@
+# python version > 3.12
+
+dimod
+dwave_cloud_client
+dwave_preprocessing
+dwave_samplers
+dwave_system
+numpy
+qiskit
+qiskit_aer
